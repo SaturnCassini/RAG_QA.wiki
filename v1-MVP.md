@@ -1,5 +1,7 @@
 # MVP v1 Specs
 
+![](https://ibb.co/Zfm3sr1)
+
 ## Requirements to run
 This will require either Windows or Mac OS to run. 
 There will be downloadables for:
