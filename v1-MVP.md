@@ -1,6 +1,6 @@
 # MVP v1 Specs
 
-![](https://ibb.co/Zfm3sr1)
+![](https://i.ibb.co/fXvbRWG/Screenshot-2024-03-01-at-22-59-57.png)
 
 ## Requirements to run
 This will require either Windows or Mac OS to run. 
