@@ -3,8 +3,9 @@
 ![](https://i.ibb.co/fXvbRWG/Screenshot-2024-03-01-at-22-59-57.png)
 
 ## Requirements to run
-This will require either Windows or Mac OS to run. 
+This will require either Linux, Windows, or Mac OS to run. 
 There will be downloadables for:
+* Linux
 * Windows
 * Mac OS
 
