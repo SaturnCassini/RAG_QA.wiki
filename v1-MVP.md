@@ -21,7 +21,7 @@ A zip file that can be unzipped to a simple directory called `Knower` which cont
 * Mistral 7b
 > * Other items?
 
-# App Functionality
+## App Functionality
 There is a very minimal chat app that allows the user to chat with all of the data that was added to the `data_source` folder. It consists of:
 * A **chat window** that will show the messages
 * A **text field** to write prompts (with faint placeholder text "Enter a prompt")
